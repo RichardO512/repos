@@ -1,0 +1,64 @@
+/* rule 1 */
+.subsection {
+  color: blue;
+}
+/* rule 2
+Will apply changes because
+it use more class.
+So the top selector will not apply
+*/
+.main .list {
+  color: red;
+}
+/* rule 3
+This will apply even though rule 2 have a lot of class
+# or id are much more important
+*/
+#blue {
+  color: blue;
+  background: yellow;
+}
+/* rule 4 
+This will apply changes
+even though they have the same id selector
+but the other one have another selector
+so this rule 4 will take change
+*/
+.main #blue {
+  background: pink;
+  color: red;
+  font-size: 24px;
+}
+/*  */
+/* NOTE:
+Combinator Symbols such as ( *, +, ~, >, empty space)
+are not or dont add any specificity
+*/
+/* Combinators */
+.class.second-class {
+  font-size: 12px;
+  /* color: red; */
+}
+.class .second-class {
+  font-size: 24px;
+  /* background-color: red; */
+}
+/* using > direct child (>) */
+/* NOTE:
+they have the same specificity value.
+So both two classes will have the same specificity
+*/
+/* rule 1 
+No Space
+*/
+.class.second-class {
+  color: red;
+}
+/* rule 2
+using ( > )
+so it means that the class name or selector
+will look for the child selector
+*/
+.class > .second-class {
+  background-color: red;
+}

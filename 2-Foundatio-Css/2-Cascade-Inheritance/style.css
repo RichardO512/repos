@@ -1,0 +1,13 @@
+/* Rule order
+Always the last selector
+will always win or will always apply the changes
+*/
+#parent {
+  color: red;
+}
+.child {
+  color: blue;
+}
+/*  */
+/*  */
+/*  */
